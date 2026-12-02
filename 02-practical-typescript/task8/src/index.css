@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+.checks { list-style: none; padding: 0; }
+.ok { color: #15803d; }
+.fail { color: #b91c1c; }
+pre { background: #f4f4f5; padding: 0.75rem; overflow-x: auto; }
