@@ -1,0 +1,4 @@
+[
+  {"course_id":"broken","course_title":null,"seats_available":"many"},
+  {"course_id":12,"course_title":"Неверный id","seats_available":-1}
+]

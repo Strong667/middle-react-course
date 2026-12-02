@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; }
+.card--selected { border-color: #2563eb; outline: 2px solid #2563eb; }
+.checks { list-style: none; padding: 0; }
+.ok { color: #15803d; }
+.fail { color: #b91c1c; }
+pre { background: #f4f4f5; padding: 0.75rem; overflow-x: auto; }

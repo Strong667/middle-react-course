@@ -1,0 +1,6 @@
+[
+  {"course_id":"react","course_title":"React-интерфейсы","seats_available":12},
+  {"course_id":"typescript","course_title":"Типизация данных","seats_available":0},
+  {"course_id":"next","course_title":"Серверный rendering","seats_available":8},
+  {"course_id":"testing","course_title":"Проверка поведения UI","seats_available":5}
+]
